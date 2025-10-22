@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Graves",
+    "age": 99,
+    "address": {
+        "street": "Travis Station",
+        "city": "Lake Jose",
+        "state": "North Carolina",
+        "zip": "01588"
+    },
+    "contact": {
+        "phone": "(232)259-8527x26374",
+        "servicePhone": "800161899"
+    },
+    "birthday": "1926-23-05",
+    "ip": "206.9.24.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Large education friend side suffer. Fast student hit challenge leave should should. Especially type affect much structure us.",
+        "bio": "Head girl way world affect head law. Recognize bank sell wind wife. Stock last politics protect visit front answer. Chair particularly development majority relationship."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
