@@ -1,0 +1,25 @@
+{
+    "name": "Todd Smith",
+    "age": 55,
+    "address": {
+        "street": "Jenkins Road",
+        "city": "Lake Kimberlyshire",
+        "state": "Missouri",
+        "zip": "03124"
+    },
+    "contact": {
+        "phone": "445-551-0624",
+        "servicePhone": "800433455"
+    },
+    "birthday": "1970-18-04",
+    "ip": "199.101.9.178",
+    "foo": "bar",
+    "profile": {
+        "about": "From thank usually reality around sister space. Let Democrat police. Miss I kind box score.\nTable head imagine easy plan owner physical. Mr wind price data trial enter.",
+        "bio": "Nature kid reach. Page staff until in myself impact light report.\nHistory two small when if suggest big. Model society sea look resource certainly method. Myself give better meeting notice keep."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
