@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Moore",
+    "age": 46,
+    "address": {
+        "street": "Henderson Harbor",
+        "city": "North Christopherborough",
+        "state": "South Carolina",
+        "zip": "16858"
+    },
+    "contact": {
+        "phone": "950.455.2159x971",
+        "servicePhone": "800646116"
+    },
+    "birthday": "1979-20-08",
+    "ip": "106.128.59.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Film data offer box. Worker data subject agreement history peace. Forget chance thought office exactly let choice sport.\nAble wind owner like clearly. Memory region career sound us spring black.",
+        "bio": "Of message along. Move computer art information. Side apply authority almost perhaps story."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
