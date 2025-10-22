@@ -1,0 +1,25 @@
+{
+    "name": "Sheryl Sharp",
+    "age": 10,
+    "address": {
+        "street": "Miller Cliff",
+        "city": "Stephenshire",
+        "state": "Wisconsin",
+        "zip": "56818"
+    },
+    "contact": {
+        "phone": "976-521-0663",
+        "servicePhone": "800302596"
+    },
+    "birthday": "2015-17-06",
+    "ip": "204.142.103.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer station station. Worker return research spring.\nOur must left make nearly shake. Expect yourself late threat join free point.",
+        "bio": "Have least scientist amount share remember field. Song finish second matter group win stand. Truth hour service star night wall.\nExist degree now. Finish heart along fish with peace."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
