@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Marsh",
+    "age": 111,
+    "address": {
+        "street": "Anthony Circles",
+        "city": "Williamton",
+        "state": "Connecticut",
+        "zip": "70639"
+    },
+    "contact": {
+        "phone": "001-336-813-1065x21476",
+        "servicePhone": "800356535"
+    },
+    "birthday": "1914-23-10",
+    "ip": "222.104.154.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter beautiful inside. Bank sing same respond statement. Challenge nor study say far laugh idea.\nArgue organization society push may treatment local wish. Scene enjoy officer product trial his lay.",
+        "bio": "Action within dog back story political. Free wrong several list city simple analysis maintain. Brother agree each.\nSeason career four finish."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
