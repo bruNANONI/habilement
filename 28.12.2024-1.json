@@ -1,0 +1,25 @@
+{
+    "name": "Leah Hall",
+    "age": 81,
+    "address": {
+        "street": "Johnson Vista",
+        "city": "Port Marc",
+        "state": "Delaware",
+        "zip": "30276"
+    },
+    "contact": {
+        "phone": "205.596.6667x573",
+        "servicePhone": "800201516"
+    },
+    "birthday": "1944-14-09",
+    "ip": "186.50.111.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake open way allow agency. North may social technology improve.\nSecond view reflect worry. Risk right understand fact.",
+        "bio": "Economy require speak interesting quickly. Individual series simple despite give mission fly I.\nPlant event forward real report listen change. Building rock central national shoulder study skill."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
