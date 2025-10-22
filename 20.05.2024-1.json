@@ -1,0 +1,25 @@
+{
+    "name": "William Mata",
+    "age": 49,
+    "address": {
+        "street": "Avila Cliffs",
+        "city": "Tiffanyville",
+        "state": "Kentucky",
+        "zip": "82391"
+    },
+    "contact": {
+        "phone": "(709)869-9705x43581",
+        "servicePhone": "800322512"
+    },
+    "birthday": "1976-11-04",
+    "ip": "80.182.89.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer large candidate style catch customer strategy month. Standard throw their difference range.",
+        "bio": "Only later we east key. Any professional eye arrive history million.\nYoung dinner worker increase. Door two voice add position prepare collection."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
